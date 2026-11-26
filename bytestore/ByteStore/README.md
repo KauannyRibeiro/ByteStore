@@ -7,8 +7,8 @@ Projeto da disciplina de Programação II (UNOESC). Integrantes: Kauanny, Matheu
   carrinho simulado (na sessão).
 - **Painel (administrador):** login seguro e CRUD completo de produtos e categorias.
 
-> **Primeira vez aqui?** Leia o [`docs/GUIA-COMPLETO.md`](docs/GUIA-COMPLETO.md): ele explica passo a passo
-> como preparar o computador, rodar o projeto, usar o GitHub e entender o código.
+> **Primeira vez aqui?** Leia o passo a passo
+> como preparar o computador, rodar o projeto e entender o código.
 
 ## Como rodar (resumo)
 
@@ -68,7 +68,7 @@ ByteStore/
 │   └── includes/           iniciar.php e os layouts (site e painel)
 ├── config/                 config.exemplo.php (modelo) e config.php (SUA senha - não vai ao Git)
 ├── database/schema.sql     Tabelas + dados de exemplo
-├── docs/                   Guia completo e diagramas
+├── docs/                   diagramas
 ├── scripts/criar-admin.php Cria/atualiza administrador pelo terminal
 └── logs/                   Log do sistema (gerado em execução)
 ```
@@ -92,9 +92,8 @@ ByteStore/
 | Exceções | `try/catch` nos DAOs e nas páginas; erro técnico vai para `logs/sistema.log`, o usuário vê mensagem amigável |
 | Senhas | `password_hash()` / `password_verify()` |
 | Segurança extra | Token CSRF em todos os formulários, `htmlspecialchars` (XSS), `session_regenerate_id`, cookie de sessão `httponly` + `samesite`, redirecionamento só para endereços internos |
-| Documentação | Este README, `docs/GUIA-COMPLETO.md`, `docs/diagramas.md` e `database/schema.sql` |
+| Documentação | Este README, `docs/diagramas.md` e `database/schema.sql` |
 
 ## Git
 
-O `.gitignore` já impede que `config/config.php` (sua senha) e os logs sejam enviados.
-O passo a passo completo do GitHub está no guia, seção 3.
+O `.gitignore` impede que `config/config.php` (sua senha) e os logs sejam enviados.
